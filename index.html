@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>أهلاً ريم</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="bg-glow"></div>
+    <div id="stars-container"></div>
+    <div id="hearts-container"></div>
+
+    <!-- Pagination Indicators -->
+    <div class="pagination-header">
+        <div class="step-dot active" data-step="1"></div>
+        <div class="step-line"></div>
+        <div class="step-dot" data-step="2"></div>
+        <div class="step-line"></div>
+        <div class="step-dot" data-step="3"></div>
+        <div class="step-line"></div>
+        <div class="step-dot" data-step="4"></div>
+        <div class="step-line"></div>
+        <div class="step-dot" data-step="5"></div>
+        <div class="step-line"></div>
+        <div class="step-dot" data-step="6"></div>
+        <div class="step-line"></div>
+        <div class="step-dot" data-step="7"></div>
+    </div>
+    
+    <!-- Step 1: Access Screen -->
+    <section id="access-screen" class="screen active">
+        <div class="content">
+            <div class="access-content glass-card-border-wrap">
+                <div class="access-content-inner glass-card">
+                    <div class="logo-wrapper">
+                        <img src="WhatsApp Image 2026-03-01 at 4.50.06 PM.jpeg" alt="ريم" class="main-image">
+                        <div class="glow-effect"></div>
+                    </div>
+                    
+                    <h2 class="soft-glow-text">بحبك يا قلبي ❤️❤️❤️</h2>
+                    
+                    <div class="password-container">
+                        <input type="text" id="password-input" placeholder="ادخلي الرقم السري يا قلبي">
+                        <p class="hint-text">دخلي الباسوورد يا قلبي <br> الباسوورد تاريخ ميلادك</p>
+                        <p id="error-message" class="error-text"></p>
+                        <button id="login-btn" class="continue-btn visible">ادخلي يلا ❤️</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Step 2: Welcome Content -->
+    <section id="main-content" class="screen hidden">
+        <div class="content">
+            <div class="logo-wrapper">
+                <img src="WhatsApp Image 2026-03-01 at 4.50.06 PM.jpeg" alt="ريم" class="main-image">
+                <div class="glow-effect"></div>
+            </div>
+            <h1 class="welcome-text gradient-text"></h1>
+            <button id="next-page-btn" class="continue-btn hidden">يلا ادخلي يا قلبي ❤️✨</button>
+        </div>
+    </section>
+
+    <!-- Step 3: Emotional Message -->
+    <section id="extra-content" class="screen hidden">
+        <div class="content">
+            <div class="glass-card-border-wrap">
+                <div class="glass-card">
+                    <p id="emotional-msg" class="message-text"></p>
+                    <button id="to-final-btn" class="continue-btn hidden">الرسالة الجاية يا قلبي ❤️✨</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Step 4: Emotional Message 2 -->
+    <section id="final-content" class="screen hidden">
+        <div class="content">
+            <div class="glass-card-border-wrap">
+                <div class="glass-card">
+                    <p id="final-msg" class="message-text"></p>
+                    <button id="to-new-emotional-btn" class="continue-btn hidden">اللي بعده يا قلبي ❤️✨</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Step 5: Emotional Message 3 -->
+    <section id="new-emotional-content" class="screen hidden">
+        <div class="content">
+            <div class="glass-card-border-wrap">
+                <div class="glass-card">
+                    <p id="new-emotional-msg" class="message-text"></p>
+                    <button id="to-true-final-btn" class="continue-btn hidden">اللي بعده يا مزتي ❤️✨</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Step 6: True Final Message -->
+    <section id="true-final-content" class="screen hidden">
+        <div class="content">
+            <div class="glass-card-border-wrap">
+                <div class="glass-card">
+                    <p id="true-final-msg" class="message-text"></p>
+                    <div id="final-heart" class="heart-icon-final hidden">❤️</div>
+                    <button id="to-last-btn" class="continue-btn hidden">اخر صفحه يا قلبي ❤️✨</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Step 7: Last Message with Logo -->
+    <section id="last-message-content" class="screen hidden">
+        <div class="content">
+            <div class="logo-wrapper mini">
+                <img src="WhatsApp Image 2026-03-01 at 4.50.06 PM.jpeg" alt="ريم" class="main-image">
+                <div class="glow-effect"></div>
+            </div>
+            <div class="glass-card-border-wrap">
+                <div class="glass-card">
+                    <p id="last-msg" class="message-text"></p>
+                    <div class="heart-icon-final visible pulse large-heart">❤️</div>
+                    <div class="contact-box">تعالي تيك توك او سناب يلا اللي يريحك مستنيكي ❤️❤️❤️</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
